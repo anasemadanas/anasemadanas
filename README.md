@@ -605,17 +605,6 @@ Repository language cards below describe public repository composition and commi
   <a href="https://anasemadanas.github.io/anas/index.html"><img src="./assets/badges/Portfolio-121013.svg" alt="Website"></a>
 </p>
 
-### ⏱️ Coding Activity
-
-<div align="center">
-  <a href="https://wakatime.com/@anasemadanas">
-    <img
-      src="https://encept-github-status.vercel.app/api/wakatime?username=@anasemadanas&theme=transparent"
-      alt="WakaTime Coding Activity"
-      width="70%"
-    />
-  </a>
-</div>
 
 <details>
 <summary><strong>🌐 More Links</strong></summary>
